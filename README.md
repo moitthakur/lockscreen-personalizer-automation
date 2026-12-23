@@ -108,11 +108,3 @@ To test the network trigger, turn Wi-Fi off and on, then look for a new Event ID
 - Wikimedia Commons: each file has its own licence. Check the file page before public use.
 
 The script only sets your lock screen. It doesn't keep or share the photos.
-
-## Files
-
-```
-UpdateLockScreen.ps1   the script
-README.md              this file
-.gitignore             keeps downloaded images and keys out of git
-```
