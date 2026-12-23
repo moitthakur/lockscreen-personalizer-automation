@@ -1,0 +1,6 @@
+# Downloaded wallpapers and temp files
+lockscreen_*.jpg
+
+# Never commit API keys or local config
+*.env
+config.local.ps1
